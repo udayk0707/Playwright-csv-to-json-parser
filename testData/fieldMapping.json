@@ -21,7 +21,7 @@
 
   "customer.individualName.lastName": "lastName",
 
-  "customer.individualName.salutation": "sal",
+  "customer.individualName.salutation": "salutation",
 
     "customer.individualName.title": "title"
 }
