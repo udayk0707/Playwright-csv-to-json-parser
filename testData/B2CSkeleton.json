@@ -1,0 +1,41 @@
+{
+  "systemInfo": {
+    "dealer": "08649",
+    "sourceSystem": "RSP CRM"
+  },
+
+  "customer": {
+
+    "individualAddresses": {
+      "privateAddress": {
+        "street": "",
+        "houseNumber": "",
+        "city": "",
+        "state": "",
+        "country": ""
+      },
+
+      "preferredAddress": "Private"
+    },
+
+    "individualCommunications": {
+      "privateCommunications": {
+        "email": "",
+        "landlinePhone": "",
+        "mobilePhone": ""
+      }
+    },
+
+    "individualDetails": {
+      "nationality": "",
+      "commerciallySelfEmployed": false
+    },
+
+    "individualName": {
+      "firstName": "",
+      "lastName": "",
+      "salutation": "",
+      "title": ""
+    }
+  }
+}

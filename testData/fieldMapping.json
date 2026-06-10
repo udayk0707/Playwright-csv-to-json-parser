@@ -1,0 +1,27 @@
+{
+  "customer.individualAddresses.privateAddress.street": "street",
+
+  "customer.individualAddresses.privateAddress.houseNumber": "houseNumber",
+
+  "customer.individualAddresses.privateAddress.city": "city",
+
+  "customer.individualAddresses.privateAddress.state": "state",
+
+  "customer.individualAddresses.privateAddress.country": "country",
+
+  "customer.individualCommunications.privateCommunications.email": "miniId",
+
+  "customer.individualCommunications.privateCommunications.landlinePhone": "phNum",
+
+  "customer.individualCommunications.privateCommunications.mobilePhone": "mobNum",
+
+  "customer.individualDetails.nationality": "nationality",
+
+  "customer.individualName.firstName": "firstName",
+
+  "customer.individualName.lastName": "lastName",
+
+  "customer.individualName.salutation": "sal",
+
+    "customer.individualName.title": "title"
+}

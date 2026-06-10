@@ -1,0 +1,72 @@
+[
+  {
+    "systemInfo": {
+      "dealer": "08649",
+      "sourceSystem": "RSP CRM"
+    },
+    "customer": {
+      "individualAddresses": {
+        "privateAddress": {
+          "street": "MG Road",
+          "houseNumber": "12",
+          "city": "Bangalore",
+          "state": "Karnataka",
+          "country": "India"
+        },
+        "preferredAddress": "Private"
+      },
+      "individualCommunications": {
+        "privateCommunications": {
+          "email": "cim_mark_antony@byom.de",
+          "landlinePhone": "801234567",
+          "mobilePhone": "9763210"
+        }
+      },
+      "individualDetails": {
+        "nationality": "nin",
+        "commerciallySelfEmployed": false
+      },
+      "individualName": {
+        "firstName": "Mark",
+        "lastName": "Antony",
+        "salutation": "Mr",
+        "title": "Analyst"
+      }
+    }
+  },
+  {
+    "systemInfo": {
+      "dealer": "08649",
+      "sourceSystem": "RSP CRM"
+    },
+    "customer": {
+      "individualAddresses": {
+        "privateAddress": {
+          "street": "MG Road",
+          "houseNumber": "12",
+          "city": "nin",
+          "state": "Karnataka",
+          "country": "nin"
+        },
+        "preferredAddress": "Private"
+      },
+      "individualCommunications": {
+        "privateCommunications": {
+          "email": "cim_ravi_kumar_antony@byom.de",
+          "landlinePhone": "801234567",
+          "mobilePhone": "9763210"
+        }
+      },
+      "individualDetails": {
+        "nationality": "Indian",
+        "commerciallySelfEmployed": false
+      },
+      "individualName": {
+        "firstName": "Ravi",
+        "lastName": "Kumar",
+        "salutation": "Mrs",
+        "title": "nin"
+      }
+    }
+  }
+]
